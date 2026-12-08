@@ -57,9 +57,6 @@ Set the environment variable for your chosen provider:
 | Provider | Environment variable |
 |---|---|
 | Gemini | `GEMINI_API_KEY` |
-| OpenAI | `OPENAI_API_KEY` |
-| OpenRouter | `OPENROUTER_API_KEY` |
-| Hugging Face | `HF_TOKEN` |
 
 **Windows (PowerShell)**
 
